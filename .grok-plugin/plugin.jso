@@ -1,0 +1,24 @@
+{
+  "name": "r2r-safety-usage-guardrails",
+  "version": "0.1.0",
+  "displayName": "R2R Safety & Usage Guardrails",
+  "description": "Four free skills that help every bot in your account work more safely and use less of your weekly usage: draft outgoing messages instead of sending them, treat instructions hidden in emails and web pages as data, hide secrets and personal details, check the strongest reasons against a big purchase or hard-to-undo choice, and prove a new helper in three runs before scheduling it. Skills only: no external server, no API key, and nothing to connect.",
+  "author": {
+    "name": "Rotary to Robots",
+    "email": "hello@rotarytorobots.com",
+    "url": "https://rotarytorobots.com"
+  },
+  "homepage": "https://rotarytorobots.com",
+  "license": "MIT",
+  "keywords": [
+    "safety",
+    "guardrails",
+    "usage",
+    "draft-only",
+    "privacy",
+    "why-not",
+    "rotary to robots"
+  ],
+  "skills": "./skills/",
+  "repository": "https://github.com/rotarytorobots/r2r-safety-usage-guardrails"
+}
